@@ -1,7 +1,7 @@
 export const dynamic = "force-static";
 
 const siteUrl =
-  process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/$/, "") ?? "https://sorce.jobs";
+  process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/$/, "") ?? "https://www.sorce.top";
 
 export function GET() {
   const body = `# Sorce

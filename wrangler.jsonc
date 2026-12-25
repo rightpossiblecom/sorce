@@ -1,0 +1,22 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "sorce",
+  "main": ".open-next/worker.js",
+  "compatibility_date": "2026-12-20",
+  "compatibility_flags": ["nodejs_compat"],
+  "assets": {
+    "directory": ".open-next/assets",
+    "binding": "ASSETS"
+  },
+  "observability": {
+    "enabled": true
+  },
+  "vars": {
+    "NEXT_PUBLIC_SITE_URL": "https://sorce.top"
+  },
+  "workers_dev": false,
+  "routes": [
+    { "pattern": "sorce.top", "custom_domain": true },
+    { "pattern": "www.sorce.top", "custom_domain": true }
+  ]
+}

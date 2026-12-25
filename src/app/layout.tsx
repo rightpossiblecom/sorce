@@ -2,7 +2,12 @@ import type { Metadata } from "next";
 import "./globals.css";
 import MagneticController from "@/components/MagneticController";
 
+const siteUrl =
+  process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/$/, "") ?? "https://www.sorce.top";
+
 export const metadata: Metadata = {
+  metadataBase: new URL(siteUrl),
+  alternates: { canonical: "/" },
   title: "Sorce | Let AI Apply to Jobs For You",
   description: "Upload your resume, swipe right on jobs, and let our AI agent apply for you.",
   icons: {
